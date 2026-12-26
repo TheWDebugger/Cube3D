@@ -1,0 +1,2 @@
+DELAYX = 1
+DELAY = 178
